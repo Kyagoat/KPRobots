@@ -1,0 +1,21 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Goblin_Miner",
+  "Modify": {
+    "Appearance": "Robot_Warrior",
+    "_CombatConfig": "CAE_Goblin_Miner",
+    "MaxHealth": 25,
+    "IsMemory": true,
+    "MemoriesCategory": "Goblin",
+    "MemoriesNameOverride": "Goblin_Miner",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Robot_Warrior.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

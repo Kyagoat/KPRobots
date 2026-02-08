@@ -1,0 +1,14 @@
+{
+  "Group": "Kyap",
+  "Name": "KPModJam",
+  "Version": "1.0.0",
+  "Description": "Mod for the modjam",
+  "Authors": [],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
